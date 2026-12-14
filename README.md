@@ -44,5 +44,6 @@ Designed an interactive dashboard to analyze marketing performance and identify 
 ##  How to Reach Me
 
 * Email: [Kerolloushesham@gmail.com](mailto:Kerolloushesham@gmail.com)
-* LinkedIn: [linkedin.com/in/kerollous-hesham](https://www.linkedin.com/in/kerollous-hesham)
+* LinkedIn: www.linkedin.com/in/kerolos-hesham
+* Website: https://keroloshesham.my.canva.site
 * GitHub: [github.com/Keroloshesham](https://github.com/Keroloshesham)
