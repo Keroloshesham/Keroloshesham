@@ -1,4 +1,4 @@
-# Kerollous Hesham
+# Kerolos Hesham
 
 [![Linkedin Badge](https://img.shields.io/badge/-Kerollous%20Hesham-blue?style=flat-square\&logo=Linkedin\&logoColor=white\&link=https://www.linkedin.com/in/kerollous-hesham)](https://www.linkedin.com/in/kerollous-hesham)
 [![GitHub followers](https://img.shields.io/github/followers/Keroloshesham?label=Follow\&style=social)](https://github.com/Keroloshesham)
@@ -6,7 +6,7 @@
 
 ---
 
-## 👋 Hi there, I'm Kerollous Hesham
+## 👋 Hi there, I'm Kerolos Hesham
 
 - I'm a **graduate from October 6 University**, Accounting Department.
 - After graduation, I made a **career shift to Data Analysis** where I found my real passion for transforming data into insights.
