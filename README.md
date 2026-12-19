@@ -28,13 +28,13 @@ I work with Power BI, SQL, Excel, and Python, with a strong focus on business-or
 
 ##  Portfolio & Featured Projects
 
-- **[E-commerce Business Performance](#)**  
+- **[E-Commerce Customer Behavior & Sales](https://github.com/Keroloshesham/E-commerce-Business-Performance)**  
 Analyzing customer purchasing behavior, revenue distribution, product performance, and shopping patterns to uncover business insights.
 
-- **[Performance Marketing Campaign](#)**  
+- **[Performance Marketing Campaign](https://github.com/Keroloshesham/Performance-Marketing-Campaign)**  
 Evaluating marketing campaign performance through ROI, acquisition costs, conversion rates, and audience analysis to identify optimization opportunities.
 
-- **[Adidas US Sales & Profitability](#)**  
+- **[Adidas US Sales & Profitability](https://github.com/Keroloshesham/Adidas-us-sales-performance-analysi)**  
 Analyzing Adidas US sales, profit performance, product categories, retailers, and regional trends to identify key business drivers.
 
 
