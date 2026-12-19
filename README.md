@@ -34,7 +34,7 @@ Analyzing customer purchasing behavior, revenue distribution, product performanc
 - **[Performance Marketing Campaign](https://github.com/Keroloshesham/Performance-Marketing-Campaign)**  
 Evaluating marketing campaign performance through ROI, acquisition costs, conversion rates, and audience analysis to identify optimization opportunities.
 
-- **[Adidas US Sales & Profitability](https://github.com/Keroloshesham/Adidas-us-sales-performance-analysi)**  
+- **[Adidas US Sales & Profitability](https://github.com/Keroloshesham/Adidas-us-sales-performance-analysis)**  
 Analyzing Adidas US sales, profit performance, product categories, retailers, and regional trends to identify key business drivers.
 
 
