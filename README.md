@@ -28,7 +28,7 @@ I work with Power BI, SQL, Excel, and Python, with a strong focus on business-or
 
 ##  Portfolio & Featured Projects
 
-- **[E-Commerce Customer Behavior & Sales](#)**  
+- **[E-commerce Business Performance](#)**  
 Analyzing customer purchasing behavior, revenue distribution, product performance, and shopping patterns to uncover business insights.
 
 - **[Performance Marketing Campaign](#)**  
