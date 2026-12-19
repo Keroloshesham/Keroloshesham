@@ -1,36 +1,42 @@
 # Kerolos Hesham
 
-[![Linkedin Badge](https://img.shields.io/badge/-Kerollous%20Hesham-blue?style=flat-square\&logo=Linkedin\&logoColor=white\&link=https://www.linkedin.com/in/kerollous-hesham)](www.linkedin.com/in/kerolos-hesham)
+[![Linkedin Badge](https://img.shields.io/badge/-Kerolos%20Hesham-blue?style=flat-square\&logo=Linkedin\&logoColor=white\&link=https://www.linkedin.com/in/kerolos-hesham)](www.linkedin.com/in/kerolos-hesham)
 [![GitHub followers](https://img.shields.io/github/followers/Keroloshesham?label=Follow\&style=social)](https://github.com/Keroloshesham)
+[![Website Badge](https://img.shields.io/badge/-%20Website-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://keroloshesham.my.canva.site)
 [![Gmail Badge](https://img.shields.io/badge/-Kerolloushesham@gmail.com-c14438?style=flat-square\&logo=Gmail\&logoColor=white\&link=mailto\:Kerolloushesham@gmail.com)](mailto:Kerolloushesham@gmail.com)
 
 ---
 
-## 👋 Hi there, I'm Kerolos Hesham
+## Hi there, I'm Kerolos Hesham
+Junior Data Analyst | Power BI | SQL | Business Analytics
 
-- I'm a **graduate from October 6 University**, Accounting Department.
-- After graduation, I made a **career shift to Data Analysis** where I found my real passion for transforming data into insights.
-- Currently, I'm developing my skills and seeking an **entry-level opportunity in Data Analysis**.
-
----
 
 ## About Me
 
-* I’m passionate about **data-driven decision making** and finding patterns through numbers.
-* Continuously learning and improving my skills in **Power BI**, **SQL**, **Excel**, and **Python**.
-* I enjoy working on **data cleaning, visualization, and storytelling** through dashboards.
-* My goal is to become a **professional Data Analyst** capable of making real business impact.
+I help businesses transform raw data into meaningful insights, understand their performance, and make better business decisions through data analysis, interactive dashboards, and business reporting.
 
----
 
-##  Projects
+## What I Do
 
-Here are some of my recent data analysis projects:
+* Data Analysis & Reporting: Analyze business data and deliver meaningful insights through structured reports.
+* Power BI Dashboards: Build interactive dashboards to monitor business performance and track key KPIs.
+* Data Cleaning & Preparation: Transform raw, inconsistent data into organized and analysis-ready datasets.
+* Business Insights & Recommendations: Identify trends, performance gaps, and opportunities to support data-driven decisions.
 
-- **[Marketing Dashboard Analysis](#)**  
-Designed an interactive dashboard to analyze marketing performance and identify growth trends.
+I work with Power BI, SQL, Excel, and Python, with a strong focus on business-oriented analysis and practical outcomes.
 
----
+
+##  Portfolio & Featured Projects
+
+- **[E-Commerce Customer Behavior & Sales](#)**  
+Analyzing customer purchasing behavior, revenue distribution, product performance, and shopping patterns to uncover business insights.
+
+- **[Performance Marketing Campaign](#)**  
+Evaluating marketing campaign performance through ROI, acquisition costs, conversion rates, and audience analysis to identify optimization opportunities.
+
+- **[Adidas US Sales & Profitability](#)**  
+Analyzing Adidas US sales, profit performance, product categories, retailers, and regional trends to identify key business drivers.
+
 
 ##  Tools & Technologies
 
@@ -41,7 +47,8 @@ Designed an interactive dashboard to analyze marketing performance and identify 
 | Excel        | For data cleaning, analysis, and visualization  |
 | Python       | For automation and advanced analytics           |
 
-##  How to Reach Me
+
+##  Let's Connect
 
 * Email: [Kerolloushesham@gmail.com](mailto:Kerolloushesham@gmail.com)
 * LinkedIn: www.linkedin.com/in/kerolos-hesham
