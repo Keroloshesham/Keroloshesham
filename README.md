@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kerolos-hesham/)
 [![GitHub followers](https://img.shields.io/github/followers/Keroloshesham?label=Follow\&style=social)](https://github.com/Keroloshesham)
 [![Website Badge](https://img.shields.io/badge/-%20Website-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://keroloshesham.my.canva.site)
-[![Gmail Badge](https://img.shields.io/badge/-Kerolloushesham@gmail.com-c14438?style=flat-square\&logo=Gmail\&logoColor=white\&link=mailto\:Kerolloushesham@gmail.com)](mailto:Kerolloushesham@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=kerolloushesham@gmail.com)
 
 ---
 
